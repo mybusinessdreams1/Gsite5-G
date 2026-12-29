@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gsite.in/sitemap.xml
